@@ -1,0 +1,20 @@
+# Versions testées avec Python 3.14.0 (Windows 11), décembre 2026.
+# Installation : .venv\Scripts\python.exe -m pip install -r requirements.txt
+
+# Données
+pandas==3.1.2
+pyarrow==26.0.1
+duckdb==2.0.1
+numpy==2.5.5
+
+# Détection (Isolation Forest, AUC)
+scikit-learn==1.9.1
+
+# Figures
+matplotlib==3.11.2
+
+# Livrables (Excel, Word, PowerPoint)
+openpyxl==3.1.5
+python-docx==1.2.0
+python-pptx==1.0.2
+lxml==6.2.1

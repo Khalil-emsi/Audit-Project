@@ -1,0 +1,21 @@
+detection,jours_alerte,alertes_par_jour,utilisateurs_signales,insiders_signales,insiders_detectes_sur_jour_malveillant,rappel_utilisateurs,precision_utilisateurs,faux_positifs_utilisateurs,pct_population_signalee,rappel_jours,precision_jours
+Règles critiques (réf. Sprint 3),132,0.3,72,44,43,0.614,0.611,28,7.2,0.083,0.621
+Règles critiques + moyennes (réf. Sprint 3),402,0.91,152,55,53,0.757,0.362,97,15.2,0.098,0.241
+UEBA statistique — 1/jour,441,1.0,186,35,30,0.429,0.188,151,18.6,0.048,0.107
+Hybride : critiques + UEBA statistique — 1/jour,527,1.2,218,49,48,0.686,0.225,169,21.8,0.094,0.176
+UEBA statistique — 2/jour,882,2.0,303,45,35,0.5,0.149,258,30.3,0.08,0.09
+Hybride : critiques + UEBA statistique — 2/jour,951,2.16,324,52,49,0.7,0.16,272,32.4,0.111,0.115
+UEBA statistique — 5/jour,2204,5.0,456,60,49,0.7,0.132,396,45.6,0.152,0.068
+Hybride : critiques + UEBA statistique — 5/jour,2257,5.12,468,62,56,0.8,0.132,406,46.8,0.167,0.073
+UEBA Isolation Forest — 1/jour,441,1.0,101,38,23,0.329,0.376,63,10.1,0.034,0.077
+Hybride : critiques + UEBA Isolation Forest — 1/jour,537,1.22,129,45,44,0.629,0.349,84,12.9,0.09,0.166
+UEBA Isolation Forest — 2/jour,882,2.0,129,40,30,0.429,0.31,89,12.9,0.056,0.062
+Hybride : critiques + UEBA Isolation Forest — 2/jour,962,2.18,156,46,45,0.643,0.295,110,15.6,0.099,0.102
+UEBA Isolation Forest — 5/jour,2204,5.0,207,46,44,0.629,0.222,161,20.7,0.101,0.045
+Hybride : critiques + UEBA Isolation Forest — 5/jour,2256,5.12,223,50,49,0.7,0.224,173,22.3,0.118,0.051
+UEBA exfiltration (itération 2) — 1/jour,441,1.0,174,30,17,0.243,0.172,144,17.4,0.035,0.079
+Hybride : critiques + UEBA exfiltration (itération 2) — 1/jour,538,1.22,208,46,44,0.629,0.221,162,20.8,0.093,0.171
+UEBA exfiltration (itération 2) — 2/jour,882,2.0,270,35,27,0.386,0.13,235,27.0,0.061,0.068
+Hybride : critiques + UEBA exfiltration (itération 2) — 2/jour,962,2.18,301,50,46,0.657,0.166,251,30.1,0.102,0.105
+UEBA exfiltration (itération 2) — 5/jour,2204,5.0,379,49,39,0.557,0.129,330,37.9,0.114,0.051
+Hybride : critiques + UEBA exfiltration (itération 2) — 5/jour,2269,5.15,400,59,55,0.786,0.147,341,40.0,0.142,0.062

@@ -1,0 +1,15 @@
+scenario,indicateur,valeur
+1,Aucun branchement USB ni connexion hors heures dans les 60 jours précédant la fenêtre de 14 jours avant le 1er acte,29 / 30
+1,Copies vers USB hors heures dans les 14 jours AVANT le 1er acte (non listées dans la clé),24 / 30
+1,Alerte règles crit. + moy. pendant ces 14 jours de préparation,25 / 30
+2,Déjà utilisateur USB dans les 60 jours précédant les faits,30 / 30
+2,Hausse médiane des branchements USB pendant la phase USB (× la référence),× 1.9
+2,Courriel de la clé adressé au manager (démission),30 / 30
+2,Branchements USB poursuivis après le courriel de démission,29 / 30 (médiane 13 j)
+2,Manqués par les règles crit. + moy. ET l'hybride 5/jour,9 / 30
+3,Courriels de griefs au manager le jour des faits,10 / 10
+3,Alerte R07 (recherche d'emploi) dans les 60 jours précédents,3 / 10
+3,Incidents avec session + courriel alarmant (≥ 5 dest.) sous le compte du manager,10 / 10 ; 2 comptes de managers seulement (8 + 2)
+3,Compte le plus touché : incidents répétés sans réaction,8 usurpations du 11/06/2010 au 10/12/2010
+3,Jours où ce manager ouvre 2 sessions = jours d'usurpation,8 / 8
+3,Destinataires du courriel alarmant vs 99e centile habituel du manager,5 à 17 (habituel ≤ 5) ; au-delà de l'habitude dans 9 cas sur 10

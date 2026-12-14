@@ -1,0 +1,27 @@
+# Environnement
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Données volumineuses (téléchargeables, non versionnées)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Licence ExactData : détail par utilisateur, extraits de journaux, clé de réponses (régénérés par src.run_all)
+livrables/tableau_de_bord.html
+outputs/tables/s2_departs_detail.csv
+outputs/tables/s3_alertes_regles.csv
+outputs/tables/s3_delai_detection.csv
+outputs/tables/s4_classement_detail.csv
+outputs/tables/s4_delai_detection.csv
+outputs/tables/s5_cas_*_chronologie.csv
+outputs/tables/s5_generalisation_detail.csv
+outputs/tables/s5_selection_cas.csv
+outputs/tables/s5_synthese_cas.csv
+outputs/tables/s5_usurpation_managers.csv
+
+# Fichiers temporaires Office
+~$*

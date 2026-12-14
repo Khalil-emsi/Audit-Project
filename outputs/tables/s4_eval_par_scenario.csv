@@ -1,0 +1,21 @@
+detection,rappel_scenario_1,rappel_scenario_2,rappel_scenario_3
+Règles critiques (réf. Sprint 3),1.0,0.1,1.0
+Règles critiques + moyennes (réf. Sprint 3),1.0,0.433,1.0
+UEBA statistique — 1/jour,0.767,0.167,0.2
+Hybride : critiques + UEBA statistique — 1/jour,1.0,0.267,1.0
+UEBA statistique — 2/jour,0.833,0.233,0.3
+Hybride : critiques + UEBA statistique — 2/jour,1.0,0.3,1.0
+UEBA statistique — 5/jour,0.933,0.5,0.6
+Hybride : critiques + UEBA statistique — 5/jour,1.0,0.533,1.0
+UEBA Isolation Forest — 1/jour,0.433,0.033,0.9
+Hybride : critiques + UEBA Isolation Forest — 1/jour,1.0,0.133,1.0
+UEBA Isolation Forest — 2/jour,0.633,0.067,0.9
+Hybride : critiques + UEBA Isolation Forest — 2/jour,1.0,0.167,1.0
+UEBA Isolation Forest — 5/jour,0.933,0.2,1.0
+Hybride : critiques + UEBA Isolation Forest — 5/jour,1.0,0.3,1.0
+UEBA exfiltration (itération 2) — 1/jour,0.533,0.033,0.0
+Hybride : critiques + UEBA exfiltration (itération 2) — 1/jour,1.0,0.133,1.0
+UEBA exfiltration (itération 2) — 2/jour,0.8,0.1,0.0
+Hybride : critiques + UEBA exfiltration (itération 2) — 2/jour,1.0,0.2,1.0
+UEBA exfiltration (itération 2) — 5/jour,0.867,0.433,0.0
+Hybride : critiques + UEBA exfiltration (itération 2) — 5/jour,1.0,0.5,1.0

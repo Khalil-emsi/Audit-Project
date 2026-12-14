@@ -1,0 +1,15 @@
+detection,rappel_scenario_1,rappel_scenario_2,rappel_scenario_3
+R01 Connexion hors heures inhabituelle,0.233,0.0,0.0
+R02 Utilisation USB inhabituelle,0.167,0.0,0.6
+R03 Pic de copies vers USB,0.167,0.433,0.0
+R04 USB hors heures inhabituel,0.167,0.0,0.4
+R05 Consultation d'un site de fuite,1.0,0.0,0.0
+R06 Consultation d'un site de logiciel espion,0.0,0.0,1.0
+R07 Hausse de la recherche d'emploi,0.0,0.633,0.0
+R08 Recherche d'emploi puis pic de copies USB,0.033,0.1,0.0
+R09 Connexion hors heures sur le poste d'un collègue,0.0,0.0,0.0
+R10 Pic d'envois externes avec pièces jointes,0.033,0.067,0.0
+R11 Pic de consultation de stockage cloud,0.0,0.167,0.0
+"Règles critiques (R05, R06, R08)",1.0,0.1,1.0
+Règles critiques + moyennes,1.0,0.433,1.0
+Toutes les règles,1.0,0.867,1.0

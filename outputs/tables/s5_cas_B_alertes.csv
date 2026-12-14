@@ -1,0 +1,3 @@
+day,score_ueba,rang_ueba,explication,regles,critique,crit_moy,ueba_top
+2010-07-06,0.7,120,"navigation web (vs pairs, z=2.5) ; sites d'emploi (sur 14 j, z=2.2)",R07,False,False,False
+2010-07-13,4.5,23,"sites d'emploi (sur 14 j, z=4.8) ; sites d'emploi (vs habitude, z=3.2) ; sites d'emploi (vs pairs, z=2.6)",R07,False,False,False

@@ -1,0 +1,12 @@
+regle,nom,severite,logique,referentiel,attack
+R01,Connexion hors heures inhabituelle,Faible,Connexion hors 7 h – 19 h alors que l'utilisateur ne l'a jamais fait dans les 60 jours précédents.,NIST AC-2(12) · CERT-10,T1078
+R02,Utilisation USB inhabituelle,Moyenne,Branchement d'un support amovible alors que l'utilisateur n'en a branché aucun dans les 60 jours précédents.,ISO 7.10 · NIST MP-7,T1052.001
+R03,Pic de copies vers USB,Moyenne,Copies de fichiers vers USB ≥ 10 et > moyenne + 3 σ des jours actifs des 60 jours précédents.,"ISO 8.12 · CERT-10, CERT-12",T1052.001
+R04,USB hors heures inhabituel,Faible,Branchement USB hors 7 h – 19 h alors que l'utilisateur ne l'a jamais fait dans les 60 jours précédents.,ISO 7.10 · CERT-10,T1052.001
+R05,Consultation d'un site de fuite,Critique,Toute visite d'un domaine de la catégorie « Sites de fuite / divulgation » (liste de surveillance).,ISO 8.23 · CERT-12,T1567
+R06,Consultation d'un site de logiciel espion,Critique,Toute visite d'un domaine de la catégorie « Logiciels espions / keyloggers ».,"ISO 8.23, 8.7",T1056.001
+R07,Hausse de la recherche d'emploi,Faible,Visites de sites d'emploi ≥ 5 et > moyenne + 3 σ des 60 jours précédents.,"CERT-4, CERT-13",—
+R08,Recherche d'emploi puis pic de copies USB,Critique,R03 déclenchée alors que R07 s'est déclenchée dans les 30 jours précédents (corrélation départ / exfiltration).,CERT-13 · NIST AC-2(13),T1052.001
+R09,Connexion hors heures sur le poste d'un collègue,Moyenne,Connexion hors heures sur le poste attitré d'un autre utilisateur (hors rôle ITAdmin).,ISO 5.15 · CERT-11,T1078
+R10,Pic d'envois externes avec pièces jointes,Faible,Courriels externes avec pièce jointe ≥ 5 et > moyenne + 3 σ des 60 jours précédents.,"ISO 5.14, 8.12",T1048
+R11,Pic de consultation de stockage cloud,Faible,Visites de services de stockage cloud ≥ 5 et > moyenne + 3 σ des 60 jours précédents.,ISO 8.23,T1567.002

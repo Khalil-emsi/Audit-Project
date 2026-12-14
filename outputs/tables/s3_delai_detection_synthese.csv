@@ -1,0 +1,10 @@
+detection,scenario,insiders,detectes,delai_median_jours,delai_max_jours,duree_activite_mediane
+"Règles critiques (R05, R06, R08)",1,30,30,0.0,0.0,7.0
+"Règles critiques (R05, R06, R08)",2,30,3,36.0,45.0,56.0
+"Règles critiques (R05, R06, R08)",3,10,10,0.0,0.0,1.0
+Règles critiques + moyennes,1,30,30,0.0,0.0,7.0
+Règles critiques + moyennes,2,30,13,36.0,54.0,56.0
+Règles critiques + moyennes,3,10,10,0.0,0.0,1.0
+Toutes les règles,1,30,30,0.0,0.0,7.0
+Toutes les règles,2,30,26,5.5,43.0,56.0
+Toutes les règles,3,10,10,0.0,0.0,1.0
